@@ -1,0 +1,11 @@
+# Replace these IDs with models available in your account.
+[workers.oc]
+model = "opencode-go/deepseek-v4.1-flash"
+
+[workers.wb]
+model = "deepseek-v4-flash"
+
+# Optional custom CLI. Use an absolute path for script arguments.
+# [workers.review]
+# kind = "json"
+# command = ["python", "/absolute/path/to/worker.py"]

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentbridge-local-cli"
+version = "0.1.0"
+description = "Delegate text to local AI CLIs through Python, JSON Lines or MCP"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.12,<2"]
+
+[project.scripts]
+agentbridge = "agentbridge.cli:main"
+agentbridge-mcp = "agentbridge.server:main"
+
+[tool.setuptools]
+packages = ["agentbridge"]
